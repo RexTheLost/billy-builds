@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Billy - Episode 2: download</title>
+<meta name="description" content="Billy - Episode 2, a first-person shooter with platforming. Free download for Windows and Android.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root { --sky: #04040a; --gold: #f4c83c; --ink: #ede3cc; --dim: #a59c8c; --denim: #2b3d69; --stitch: #d09e54; --blue: #5a99ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--sky); color: var(--ink); font: 17px/1.55 "Courier New", ui-monospace, monospace; }
+  img { image-rendering: pixelated; display: block; width: 100%; height: auto; }
+  .hero img { max-width: 960px; margin: 0 auto; }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px 56px; }
+  h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .bar { background: var(--denim); border-top: 1px solid #5c76ad; padding: 22px 18px 24px; position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+  .bar::before { content: ""; position: absolute; left: 8px; right: 8px; top: 6px; border-top: 2px dashed var(--stitch); }
+  .bar h2 { margin: 6px 0 4px; font-size: 1.25rem; color: #fff; }
+  .bar p { margin: 0 0 14px; font-size: .95rem; }
+  a.get { display: inline-block; background: var(--gold); color: #1c1405; font-weight: 700; text-decoration: none; padding: 13px 20px; }
+  a.get:hover, a.get:focus-visible { background: #fff; }
+  .ver { text-align: center; color: var(--dim); margin: 12px 0 34px; }
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 34px; }
+  figure { margin: 0; } figcaption { color: var(--dim); font-size: .88rem; margin-top: 6px; }
+  h2.s { color: var(--gold); font-size: 1.15rem; margin: 34px 0 8px; } h3 { margin: 14px 0 2px; font-size: 1rem; color: var(--blue); }
+  ul { margin: 0; padding-left: 20px; } .scroll { overflow-x: auto; } table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  td, th { text-align: left; padding: 6px 10px 6px 0; border-bottom: 1px solid #2a2a3a; } th { color: var(--dim); font-weight: 400; }
+</style>
+</head>
+<body>
+<div class="hero"><img src="title.png" width="960" height="540" alt="The title screen: yellow text crawling away into the stars"></div>
+<main>
+  <h1>Billy: Is it really so bad to hunt down and kill Rainbow Nazis as they try to take over the world? OK, let me grab my pickaxe, glock, and some ketamine, we've got a mission.<br>Episode 2: The Prequel That Never Really Happened</h1>
+  <div class="bar">
+    <div><h2>Android</h2><p>Open the file after it downloads and press Install. The first time, Android asks you to allow installs from your browser. 64-bit phones, Android 7 or newer.</p>
+      <a class="get" href="https://github.com/RexTheLost/billy-builds/releases/latest/download/Billy-android.apk">Download for Android</a></div>
+    <div><h2>Windows</h2><p>Unzip and run Billy.exe. Nothing to install. If Windows warns you, choose More info, then Run anyway.</p>
+      <a class="get" href="https://github.com/RexTheLost/billy-builds/releases/latest/download/Billy-windows.zip">Download for Windows</a></div>
+  </div>
+  <p class="ver">Version <span id="version">0.4.0</span>. The game finds its own updates on the title screen.</p>
+  <div class="shots">
+    <figure><img src="lordnux.png" alt="LordNux on the radio at the start of the first level"><figcaption>LordNux, your commanding officer, on the radio</figcaption></figure>
+    <figure><img src="gremnux.png" alt="Gremnux on the radio"><figcaption>What he turns into when the ketamine runs out</figcaption></figure>
+    <figure><img src="phone.png" alt="The game on a phone with touch controls"><figcaption>On a phone</figcaption></figure>
+  </div>
+  <h2 class="s">Controls</h2>
+  <div class="scroll"><table>
+    <tr><th></th><th>Phone</th><th>Keyboard and mouse</th><th>Gamepad</th></tr>
+    <tr><td>Walk, look</td><td>left thumb, right thumb</td><td>WASD, mouse</td><td>sticks</td></tr>
+    <tr><td>Shoot</td><td>FIRE</td><td>left click</td><td>RT</td></tr>
+    <tr><td>Jump (twice, hold to float)</td><td>JUMP</td><td>Space</td><td>A</td></tr>
+    <tr><td>Use</td><td>USE</td><td>E</td><td>X</td></tr>
+    <tr><td>Ketamine</td><td>K</td><td>Q</td><td>B</td></tr>
+    <tr><td>Change weapon</td><td>GUN</td><td>number keys, wheel</td><td>LB, RB</td></tr>
+  </table></div>
+  <h2 class="s">What's new</h2>
+  <!--news--><!--/news-->
+</main>
+</body>
+</html>
